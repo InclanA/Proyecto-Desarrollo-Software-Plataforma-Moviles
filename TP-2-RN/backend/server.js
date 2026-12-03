@@ -9,7 +9,7 @@ app.use(express.json());
 
 const dbDir = path.join(__dirname, 'db');
 const productos = path.join(dbDir, 'productos.json');
-
+const usuarios = path.join(dbDir, 'usuarios.json');
 
 function leerJson(filePath, fallback = []) {
   try {
@@ -37,6 +37,10 @@ app.post("/checkout", (req, res) => {
     const { productos: productosSeleccionados } = req.body;
     const productosData = leerJson(productos);
     const productosEnCarrito = productosData.filter(p => productosSeleccionados.includes(p.id));
+  
+    const usuariosData = leerJson(usuarios, []);
+    usuariosData.push({ nombre, direccion, metodo_pago });
+    fs.writeFileSync(usuarios, JSON.stringify(usuariosData, null, 2));
 
     res.render('checkout', { productosEnCarrito });
 });
