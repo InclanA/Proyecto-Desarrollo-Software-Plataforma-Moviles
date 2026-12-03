@@ -1,0 +1,732 @@
+/*estos son los colores que elegimos para usar en toda la página */
+:root {
+  --ink: #263b30;
+  --muted: #718077;
+  --paper: #f7f9f6;
+  --white: #ffffff;
+  --green: #557765;
+  --green-dark: #365846;
+  --green-light: #b3d9bd;
+  --line: #e1e8e1;
+
+  /*son los colores principal de bootstrap */
+  --bs-primary: #557765;
+  --bs-body-font-family: "DM Sans", sans-serif;
+}
+
+
+/* el estilo principal de la página */
+body {
+  margin: 0;
+  font-family: "DM Sans", sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+  line-height: 1.7;
+}
+
+/* elegimos otra letra para los títulos y nombres */
+h1, h2, h3, h4,
+.navbar-brand,
+.footer-brand {
+  font-family: "Manrope", sans-serif;
+  letter-spacing: -0.045em;
+}
+
+/* Sacamos el subrayado de los enlaces */
+a {
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+/* Evita que las imágenes se salgan de su espacio */
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+
+/* NAVEGACIÓN: la barra de arriba de la página */
+
+/* Estilos de la barra */
+.site-nav {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  padding: 15px 0;
+  background: rgba(247, 249, 246, 0.95);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--line);
+}
+
+/* Estilos del nombre y logo */
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--ink);
+  font-size: 1rem;
+  font-weight: 800;
+}
+
+
+
+/* Texto pequeño debajo del nombre */
+.navbar-brand small {
+  display: block;
+  color: var(--muted);
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+/* Tamaño y forma del logo */
+.brand-mark {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+/* Estilos de los enlaces del menú */
+.nav-link {
+  padding: 10px 12px !important;
+  color: var(--ink) !important;
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+/* Estilos del botón Cómo llegar */
+.btn-primary-nav {
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 30px;
+  background: var(--green);
+  color: var(--white);
+  font-size: 0.86rem;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+
+
+/* PORTADA: primera parte que vemos al entrar */
+
+/* Preparamos el espacio de la portada */
+.hero-section {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 620px;
+  height: min(790px, 90vh);
+  overflow: hidden;
+  background: #263b30;
+}
+
+/* IMAGEN: ocupa todo el fondo sin deformarse */
+.hero-photo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+  image-rendering: auto;
+  opacity: 1;
+}
+
+/* DEGRADADO: capa que va encima de la imagen */
+.hero-shade {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* TEXTO: título y contenido de la portada */
+.hero-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  padding-top: 90px;
+  padding-bottom: 90px;
+  color: var(--white);
+}
+
+/* Tamaño y estilo del título principal */
+.hero-content h1 {
+  font-size: clamp(2.5rem, 5vw, 5rem);
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -0.05em;
+}
+
+/* Estilos de los párrafos de la portada */
+.hero-content p {
+  max-width: 650px;
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+
+/* BOTONES: estilos de los botones principales */
+
+/* Apariencia del botón */
+.btn-primary {
+  background: var(--green);
+  border-color: var(--green);
+  border-radius: 30px;
+  padding: 12px 24px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+
+
+/*esta es la seccion del footer */
+
+/* aca son los espacio y colores del pie de la pagina */
+.site-footer {
+  padding: 75px 0 25px;
+  color: var(--ink);
+  background: var(--paper);
+}
+
+/* los stilos del logo del footer */
+.footer-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 13px;
+  color: var(--ink);
+  font-size: 1.05rem;
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+/* Texto pequeño debajo del nombre */
+.footer-brand small {
+  display: block;
+  color: var(--muted);
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+/* Estilos de los títulos del footer */
+.site-footer h3 {
+  margin-bottom: 20px;
+  color: var(--ink);
+  font: 700 0.8rem "DM Sans", sans-serif;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+
+
+/* Estilos del texto de contacto */
+.site-footer p {
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+/* Es para acomodar los iconos uno al lado del otro */
+.social-links {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+/* Forma y tamaño de los botones de redes */
+.social-links a {
+  display: grid;
+  width: 40px;
+  height: 40px;
+  place-items: center;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  color: var(--green);
+  font-size: 1.05rem;
+  transition: 0.2s;
+}
+
+
+/* Acomodamos el texto de abajo */
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-top: 65px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.75rem;
+}
+
+
+/* estos son los cambios para pantallas medianas */
+@media (max-width: 991px) {
+
+  /*le agregamos espacio al menu desplegado */
+  .navbar-collapse {
+    padding: 15px 0;
+  }
+
+  /* hacemos que cada enlace ocupe todo el ancho */
+  .nav-item {
+    width: 100%;
+  }
+
+  /* separamos el botón del resto */
+  .btn-primary-nav {
+    margin-top: 8px;
+  }
+
+  /* cambiamos la altura de la portada */
+  .hero-section {
+    min-height: 650px;
+  }
+
+  /* ajustamos el espacio del contenido */
+  .hero-content {
+    padding-top: 70px;
+  }
+}
+
+
+/* estos son los cambios para pantallas chicas */
+@media (max-width: 767px) {
+
+  /*le ajustamos el tamaño de la portada */
+  .hero-section {
+    height: 760px;
+    min-height: 0;
+    max-height: 90vh;
+  }
+
+  /* acomodamos la imagen de fondo */
+  .hero-photo {
+    object-position: center center;
+  }
+
+ 
+  /* Ajustamos los espacios de la portada */
+  .hero-content {
+    padding-top: 50px;
+    padding-bottom: 50px;
+  }
+
+  /* Hacemos más chico el título */
+  .hero-content h1 {
+    font-size: clamp(2.3rem, 9vw, 3.5rem);
+  }
+
+  /* Achicamos los párrafos */
+  .hero-content p {
+    font-size: 1rem;
+  }
+
+  /* Reducimos el espacio del footer */
+  .site-footer {
+    padding: 50px 0 20px;
+  }
+
+  /* Ponemos los elementos del footer uno debajo del otro */
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    margin-top: 45px;
+  }
+}
+/* GALERÍA EXPOTEC: estilos para mostrar las fotos */
+
+/* Espacio general de la galería */
+.carrusel {
+  padding: 140px 0 80px;
+  background: var(--paper, #f7f9f6);
+  min-height: 600px;
+}
+
+/* Centramos el título y su descripción */
+.galeria-encabezado {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+/* Texto pequeño que aparece arriba del título */
+.galeria-etiqueta {
+  color: var(--green, #557765);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/* Título principal de la galería */
+.galeria-encabezado h1 {
+  color: var(--ink, #263b30);
+  font-family: "Manrope", sans-serif;
+  font-weight: 800;
+  font-size: clamp(32px, 5vw, 48px);
+  margin: 12px 0;
+}
+
+/* Color del texto de descripción */
+.galeria-encabezado p {
+  color: var(--muted, #718077);
+}
+
+/* Acomodamos las tarjetas en tres columnas */
+.galeria-drive {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+/* Apariencia de cada tarjeta de imagen */
+.tarjeta-imagen {
+  min-width: 0;
+  background: white;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, .07);
+}
+
+/* Tamaño y forma de las fotos */
+.tarjeta-imagen img {
+  width: 100%;
+  height: 260px;
+  display: block;
+  object-fit: cover;
+  background: #e8eee9;
+}
+
+/* Espacio del texto debajo de cada foto */
+.imagen-info {
+  padding: 16px;
+}
+
+/* Estilos del título de cada imagen */
+.imagen-info h3 {
+  font-size: 15px;
+  font-weight: 700;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+
+
+
+.presentacion {
+    max-width: 1400px;
+    margin: 40px auto;
+    padding: 25px;
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.presentacion .contenido {
+    width: 100%;
+}
+
+.presentacion .tarjeta {
+    height: 100%;
+}
+
+.presentacion .tarjeta img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+
+.contenido-tarjeta {
+    padding: 20px;
+    text-align: center;
+}
+
+.contenido-tarjeta h2 {
+    color: #172e68;
+    font-size: 1.5rem;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.contenido-tarjeta p {
+    font-size: 1.05rem;
+    line-height: 1.8;
+}
+
+
+
+.galeria-controles {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 30px auto;
+}
+
+.galeria-controles button {
+    padding: 10px 20px;
+    background: #172e68;
+    color: white;
+    border: none;
+    border-radius: 6px;
+}
+
+
+@media (max-width: 900px) {
+    .presentacion {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .presentacion {
+        grid-template-columns: 1fr;
+    }
+
+    .presentacion .tarjeta img {
+        height: 220px;
+    }
+}
+
+
+
+
+/* Mensaje que aparece mientras carga la galería */
+.estado-galeria {
+  text-align: center;
+  padding: 25px;
+}
+
+/* Cambia el color cuando aparece un error */
+.estado-galeria.error {
+  color: #b42318;
+}
+
+/* Acomodamos los botones para cambiar de página */
+.galeria-controles {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+  margin-top: 35px;
+}
+
+/* Estilos de los botones de la galería */
+.galeria-controles button {
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 22px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+/* Cambia el color cuando pasamos el mouse */
+.galeria-controles button:hover:not(:disabled) {
+  background: var(--green-dark, #365846);
+}
+
+/* Apariencia de los botones desactivados */
+.galeria-controles button:disabled {
+  opacity: .4;
+  cursor: not-allowed;
+}
+
+/* Estilos del número de página */
+#galeria-pagina {
+  font-weight: 700;
+  color: var(--ink, #263b30);
+}
+
+
+/* TABLETS Y CELULARES: acomodamos la galería */
+@media (max-width: 768px) {
+
+  /* Pasamos de tres columnas a dos */
+  .galeria-drive {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  /* Achicamos las fotos */
+  .tarjeta-imagen img {
+    height: 210px;
+  }
+}
+
+
+/* CELULARES CHICOS: hacemos que entre todo mejor */
+@media (max-width: 520px) {
+
+  /* Mostramos una tarjeta por fila */
+  .galeria-drive {
+    grid-template-columns: 1fr;
+  }
+
+  /* Juntamos los botones */
+  .galeria-controles {
+    gap: 10px;
+  }
+
+  /* Achicamos los botones */
+  .galeria-controles button {
+    padding: 10px 12px;
+    font-size: 13px;
+  }
+}
+
+.previous-expotec {
+  text-align: center;
+}
+
+.orientation-card {
+  height: 100%;
+  overflow: hidden;
+}
+
+
+.orientation-image {
+  width: 150%;
+  height: 250px;
+}
+
+.orientation-image img {
+  width: 100%;
+  height: 100%;
+}
+
+
+.orientation-content {
+  padding: 10px;
+}
+
+
+
+
+
+
+
+
+ .presentacion-anio {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 25px;
+    text-align: center;
+}
+
+.presentacion-anio h2,
+.galeria-anio h2 {
+    color: #172e68;
+    font-size: 1.8rem;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.presentacion-anio p,
+.descripcion-galeria {
+    color: #606b80;
+    font-size: 1.05rem;
+    line-height: 1.8;
+    text-align: center;
+}
+
+.galeria-anio {
+    text-align: center;
+    padding: 25px 20px;
+}
+
+.contenedor-galeria {
+    max-width: 1400px;
+    margin: 30px auto;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    padding: 0 20px;
+}
+
+.contenedor-galeria img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    display: block;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(20, 35, 75, .15);
+    transition: transform .3s ease;
+    cursor: pointer;
+}
+
+
+
+
+#contadorImagen {
+    position: absolute;
+    bottom: 15px;
+    color: white;
+    font-size: 15px;
+}
+
+
+.pagina-2026 .contenedor-galeria {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.pagina-2026 .contenedor-galeria img {
+    height: 550px;
+    width: 100%;
+}
+@media (max-width: 700px) {
+    .contenedor-galeria {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .contenedor-videos {
+        grid-template-columns: 1fr;
+    }
+
+    .tarjeta-video video {
+        height: 250px;
+    }
+}
+
+@media (max-width: 600px) {
+    .presentacion-anio h2,
+    .galeria-anio h2 {
+        font-size: 1.4rem;
+    }
+
+    .contenedor-galeria img {
+        height: 220px;
+    }
+
+    .visor-imagen {
+        padding: 50px 45px;
+    }
+
+    .visor-imagen img {
+        max-width: 100%;
+        max-height: 70vh;
+    }
+
+    .flecha-visor {
+        width: 35px;
+        height: 35px;
+        font-size: 18px;
+    }
+
+    .anterior {
+        left: 5px;
+    }
+
+    .siguiente {
+        right: 5px;
+    }
+}
+
+@media (max-width: 450px) {
+    .contenedor-galeria {
+        grid-template-columns: 1fr;
+    }
+}
