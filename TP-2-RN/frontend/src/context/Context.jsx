@@ -4,11 +4,13 @@ export const Elcarro = createContext();
 
 export function Carritox({children}){
     //compartimos los daros del carro con todas las pantallas de nuestra app
-    const [carrito, setCarrito] = useState();
+    const [carrito, setCarrito] = useState([]);
 
     function añadir (producto) {
-        setCarrito([...carrito, producto]);
-    
+        setCarrito((productosActuales) => [
+            ...productosActuales,
+            { ...producto, cantidad: 1 }
+        ]);
     }
      return (
         <Elcarro.Provider value={{carrito, añadir}}>{children}</Elcarro.Provider>

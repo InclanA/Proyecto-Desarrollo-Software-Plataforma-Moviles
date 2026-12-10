@@ -1,7 +1,7 @@
 [
     {
-        "nombre": "",
-        "direccion": "",
-        "metodo_pago": ""
+        "nombre": "Alejandro",
+        "direccion": "Calle Falsa 123",
+        "metodo_pago": "Efectivo"
     }
 ]

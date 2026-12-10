@@ -1,6 +1,6 @@
-import { View,StyleSheet,ScrollView,Text,FlatList} from 'react-native';
-import Pro from "../hooks/Productos";
+import { ScrollView, StyleSheet, Text, View } from 'react-native';
 import Carga from "../components/Cargando";
+import Pro from "../hooks/Productos";
 
 export default function App(){
   const productos = Pro()

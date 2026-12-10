@@ -1,9 +1,182 @@
-[{
-    "id": 1,
-    "nombre": "",
-    "descripcion": "",
-    "precio": 0,
-    "imagen": "",
-    "categoria": "",
-    "stock": 0
-}]
+[
+    {
+        "id": 1,
+        "nombre": "Procesador Ryzen 5 5600",
+        "descripcion": "Procesador AMD de 6 nucleos y 12 hilos",
+        "precio": 250000,
+        "imagen": "https://product.hstatic.net/1000333506/product/5600_2_da60f9f299554f6cb9c53ffcebc9014c.jpg",
+        "categoria": "Procesadores",
+        "stock": 10
+    },
+    {
+        "id": 2,
+        "nombre": "Placa de video RTX 3060",
+        "descripcion": "Placa NVIDIA de 12GB GDDR6",
+        "precio": 800000,
+        "imagen": "https://cdn.dooca.store/973/products/lv2cnua4fhc5axi3m26yskth2cfullljwwwe.jpg?v=1664280890&webp=0",
+        "categoria": "Placas de video",
+        "stock": 5
+    },
+    {
+        "id": 3,
+        "nombre": "Memoria RAM 16GB",
+        "descripcion": "Memoria DDR4 de 3200MHz",
+        "precio": 220000,
+        "imagen": "https://www.elitstore.com/idea/md/97/myassets/products/093/pc-ram-bellek-16gb-ddr4-3200mhz-4207.jpeg?revision=1769796256",
+        "categoria": "Memorias",
+        "stock": 15
+    },
+    {
+        "id": 4,
+        "nombre": "SSD 1TB",
+        "descripcion": "Disco solido de 1TB",
+        "precio": 390000,
+        "imagen": "https://imagecdn.jw.com.au/media/catalog/product/9/9/99333697_9527912017.jpg?height=514&image-type=image&store=default&width=514",
+        "categoria": "Almacenamiento",
+        "stock": 8
+    },
+    {
+        "id": 5,
+        "nombre": "Fuente 650W",
+        "descripcion": "Fuente 80 Plus Bronze",
+        "precio": 150000,
+        "imagen": "https://images.kabum.com.br/produtos/fotos/912182/fonte-mach1-steady-650w-80-plus-bronze-pfc-ativo-preto-650steady_1761317294_g.jpg",
+        "categoria": "Fuentes",
+        "stock": 7
+    },
+    {
+        "id": 6,
+        "nombre": "Procesador Ryzen 7 5700X",
+        "descripcion": "Procesador AMD de 8 nucleos y 16 hilos",
+        "precio": 395000,
+        "imagen": "https://images.hind.ee/8832/39/amd-ryzen-7-5700x-10.jpg",
+        "categoria": "Procesadores",
+        "stock": 6
+    },
+    {
+        "id": 7,
+        "nombre": "Procesador Intel Core i5 12400F",
+        "descripcion": "Procesador Intel de 6 nucleos y 12 hilos",
+        "precio": 260000,
+        "imagen": "https://product.hstatic.net/200000420363/product/_new_-anh-sp-web_cc8d027ca9f440bfba2a940efd5c2e8b_1024x1024.png",
+        "categoria": "Procesadores",
+        "stock": 9
+    },
+    {
+        "id": 8,
+        "nombre": "Placa de video RTX 4060",
+        "descripcion": "Placa NVIDIA con 8GB GDDR6",
+        "precio": 635000,
+        "imagen": "https://img.pccomponentes.com/articles/1073/10738412/1860-msi-geforce-rtx-4060-ventus-2x-black-oc-8gb-gddr6-dlss3.jpg",
+        "categoria": "Placas de video",
+        "stock": 4
+    },
+    {
+        "id": 9,
+        "nombre": "Placa de video RX 6600",
+        "descripcion": "Placa AMD Radeon de 8GB",
+        "precio": 480000,
+        "imagen": "https://www.cdiscount.com/pdt2/2/0/g/1/700x700/113100120g/rw/carte-graphique-sapphire-radeon-rx-6600-pulse.jpg",
+        "categoria": "Placas de video",
+        "stock": 6
+    },
+    {
+        "id": 10,
+        "nombre": "Memoria RAM 8GB",
+        "descripcion": "Memoria DDR4 de 2666MHz",
+        "precio": 130000,
+        "imagen": "https://www.geonix.in/cdn/shop/files/6ebd3e6b8ceca6dfbe11916fb4d0dd3a_2d4854d0-7dc2-4c83-bda8-723b3d39f453.jpg?v=1763359554&width=2489",
+        "categoria": "Memorias",
+        "stock": 20
+    },
+    {
+        "id": 11,
+        "nombre": "Memoria RAM 32GB",
+        "descripcion": "Memoria DDR4 de 3200MHz",
+        "precio": 420000,
+        "imagen": "https://img.danawa.com/prod_img/500000/646/450/img/94450646_1.jpg?_v=20250721171912&shrink=360%3A360",
+        "categoria": "Memorias",
+        "stock": 12
+    },
+    {
+        "id": 12,
+        "nombre": "SSD 500GB",
+        "descripcion": "Disco solido SATA de 500GB",
+        "precio": 220000,
+        "imagen": "https://asset.conrad.com/media10/isa/160267/c1/-/de/002995311PI02/image.jpg?align=center&ex=400&ey=400&format=jpg&x=400&y=400",
+        "categoria": "Almacenamiento",
+        "stock": 10
+    },
+    {
+        "id": 13,
+        "nombre": "SSD NVMe 2TB",
+        "descripcion": "Disco solido M.2 NVMe de 2TB",
+        "precio": 700000,
+        "imagen": "https://serverorbit.com/images/detailed/195/MZ-V9E2T0BAM-Samsung-990-Evo-2TB-M.2-V-Nand-TLC-SSD.jpg",
+        "categoria": "Almacenamiento",
+        "stock": 5
+    },
+    {
+        "id": 14,
+        "nombre": "Disco rigido 2TB",
+        "descripcion": "Disco HDD de 2TB SATA",
+        "precio": 250000,
+        "imagen": "https://bizweb.dktcdn.net/100/329/122/products/seagate-barracuda-3-5-2tb-1-448b33e7-d160-4ba7-afd0-2722d82304ba.jpg?v=1638370473793",
+        "categoria": "Almacenamiento",
+        "stock": 7
+    },
+    {
+        "id": 15,
+        "nombre": "Fuente 750W",
+        "descripcion": "Fuente de alimentacion 80 Plus Gold",
+        "precio": 280000,
+        "imagen": "https://ddtech.mx/assets/uploads/45e191cb92f93383ec028d9c5e598cc9.png",
+        "categoria": "Fuentes",
+        "stock": 6
+    },
+    {
+        "id": 16,
+        "nombre": "Fuente 550W",
+        "descripcion": "Fuente de alimentacion 80 Plus Bronze",
+        "precio": 130000,
+        "imagen": "https://www.composantspc.com/WebRoot/StoreES2/Shops/64433356/5BD4/AD5C/EE5D/4234/0A0C/6D0A/F9D6/k1.jpg",
+        "categoria": "Fuentes",
+        "stock": 10
+    },
+    {
+        "id": 17,
+        "nombre": "Motherboard ASUS B550M",
+        "descripcion": "Placa madre AM4 compatible con Ryzen",
+        "precio": 200000,
+        "imagen": "https://www.tradeinn.com/f/14004/140049051_2/asus-prime-b550m-a-motherboard-refurbished.jpg",
+        "categoria": "Placas madre",
+        "stock": 8
+    },
+    {
+        "id": 18,
+        "nombre": "Motherboard Gigabyte H610M",
+        "descripcion": "Placa madre compatible con Intel LGA1700",
+        "precio": 150000,
+        "imagen": "https://static.gigabyte.com/StaticFile/Image/Global/ded3aa28032ef5adb249125e85beb5ab/Product/34303",
+        "categoria": "Placas madre",
+        "stock": 7
+    },
+    {
+        "id": 19,
+        "nombre": "Gabinete Gamer RGB",
+        "descripcion": "Gabinete con panel lateral transparente y ventiladores RGB",
+        "precio": 180000,
+        "imagen": "https://caleta.pe/fotos/9142.png",
+        "categoria": "Gabinetes",
+        "stock": 5
+    },
+    {
+        "id": 20,
+        "nombre": "Cooler CPU DeepCool",
+        "descripcion": "Disipador de aire para procesadores",
+        "precio": 85000,
+        "imagen": "https://cdn2.cellphones.com.vn/x/media/catalog/product/t/e/text_ng_n_1__1_45.png",
+        "categoria": "Refrigeracion",
+        "stock": 11
+    }
+]
