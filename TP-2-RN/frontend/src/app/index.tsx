@@ -1,30 +1,39 @@
-import { View,StyleSheet,ScrollView,Text,FlatList} from 'react-native';
-import Pro from "../hooks/Productos";
+import { View, Text, FlatList, StyleSheet } from "react-native";
+import useProductos from "../hooks/useProductos";
 import Carga from "../components/Cargando";
+import Productos from "../components/Productoss";
 
-export default function App(){
-  const productos = Pro()
+export default function Inicio() {
+const productos = useProductos();
 
-if(!productos){
-    return <Carga/>;
-  }
+if (!productos) {
+    return <Carga />;
+}
 
-return(
-<ScrollView style={estilos.scroll}>
-<View style={estilos.elcss}>
-  <Text>mi local de hardware :v </Text>
+return (
+<View style={estilos.contenedor}>
+<Text style={estilos.titulo}>el local de mr inclan :v</Text>
+<FlatList
+    data={productos}
+    keyExtractor={item => String(item.id)}
+    renderItem={({ item }) => (
+        <Productos producto={item} />
+    )}
+/>
 </View>
-</ScrollView>
 );
 }
 
 const estilos = StyleSheet.create({
-  scroll: {
+contenedor: {
     flex: 1,
-    padding: 15, 
-    justifyContent: "center",
-  },
-  elcss:{
-  backgroundColor: "blue",    
-  }
+    padding: 20,
+    backgroundColor: "#7a8568",
+},
+titulo: {
+    fontSize: 28,
+    fontWeight: "bold",
+    color: "white",
+    marginBottom: 20,
+},
 });

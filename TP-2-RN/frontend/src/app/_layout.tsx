@@ -7,16 +7,20 @@ export default function Layout() {
 return (
 <Carritox>
 <Stack>
-  <Stack.Screen name="index"
-    options={{ title: "local de hard de inclan " }}
+  <Stack.Screen 
+    name="index"
+    options={{ title: "mi local" }}
   />
-  <Stack.Screen name="detalle/[id]"
+  <Stack.Screen 
+    name="detalle/[id]"
     options={{ title: "los detalle de mis producto" }}
   />
-  <Stack.Screen name="carrito"
+  <Stack.Screen 
+    name="carrito"
     options={{ title: "mi carrito :v" }}
   />
-  <Stack.Screen name="checkout"
+  <Stack.Screen 
+    name="checkout"
     options={{ title: "finalizar tu compra" }}
   />
 </Stack>
